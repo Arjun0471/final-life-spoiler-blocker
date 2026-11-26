@@ -16,6 +16,9 @@
 .lsh-spoiler .ytp-progress-bar-container,
 .lsh-spoiler [class*="TimeDisplay"],
 .lsh-spoiler [class*="ProgressBar"],
+.lsh-spoiler [class*="progress" i],
+.lsh-spoiler [class*="resume" i],
+.lsh-spoiler [id*="progress" i],
 .lsh-spoiler ytm-thumbnail-overlay-time-status-renderer {
   display: none !important;
 }
