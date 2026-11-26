@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Final Life Spoiler Blocker",
+  "version": "1.0",
+  "description": "Hides video lengths on YouTube for Final Life episodes so deaths don't get spoiled.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*", "https://m.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["hide.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

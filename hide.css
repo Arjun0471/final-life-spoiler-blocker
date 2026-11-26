@@ -1,0 +1,45 @@
+/* Thumbnail duration badges + watched/resume progress bars on matching cards,
+   including the inline hover-preview player when it renders inside the card */
+.lsh-spoiler ytd-thumbnail-overlay-time-status-renderer,
+.lsh-spoiler ytd-thumbnail-overlay-resume-playback-renderer,
+.lsh-spoiler yt-thumbnail-overlay-badge-view-model,
+.lsh-spoiler yt-thumbnail-badge-view-model,
+.lsh-spoiler yt-thumbnail-overlay-progress-bar-view-model,
+.lsh-spoiler badge-shape[class*="thumbnail"],
+.lsh-spoiler .badge-shape-wiz--thumbnail-default,
+.lsh-spoiler .yt-badge-shape--thumbnail-default,
+.lsh-spoiler [class*="thumbnail-overlay-badge"],
+.lsh-spoiler [class*="time-status"],
+.lsh-spoiler #time-status,
+.lsh-spoiler #progress,
+.lsh-spoiler .ytp-time-display,
+.lsh-spoiler .ytp-progress-bar-container,
+.lsh-spoiler [class*="TimeDisplay"],
+.lsh-spoiler [class*="ProgressBar"],
+.lsh-spoiler ytm-thumbnail-overlay-time-status-renderer {
+  display: none !important;
+}
+
+/* Hover preview while the mouse is over a spoiler card */
+html.lsh-preview :is(ytd-video-preview, #video-preview, #inline-player, #inline-preview-player)
+  :is(ytd-thumbnail-overlay-time-status-renderer, yt-thumbnail-badge-view-model,
+      yt-thumbnail-overlay-badge-view-model, badge-shape, [class*="time-status"],
+      [class*="TimeDisplay"], [class*="ProgressBar"], [class*="progress-bar"],
+      .ytp-time-display, .ytp-progress-bar-container, #progress, #time-status) {
+  display: none !important;
+}
+
+/* Watch page: total length, remaining time, progress bar (and its hover tooltip) */
+html.lsh-watch .ytp-time-display,
+html.lsh-watch .html5-video-player [class*="time-display"],
+html.lsh-watch .html5-video-player [class*="time-wrapper"],
+html.lsh-watch .html5-video-player [class*="time-remaining"],
+html.lsh-watch .html5-video-player [class*="TimeDisplay"],
+html.lsh-watch .ytp-time-duration,
+html.lsh-watch .ytp-time-separator,
+html.lsh-watch .ytp-time-remaining-duration,
+html.lsh-watch .ytp-progress-bar-container,
+html.lsh-watch .ytp-tooltip,
+html.lsh-watch .ytp-chapter-container {
+  visibility: hidden !important;
+}
